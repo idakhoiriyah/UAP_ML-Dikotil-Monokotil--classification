@@ -96,9 +96,9 @@ Sementara itu, pada model **ResNet50** dan **MobileNetV2**, preprocessing disesu
 
 | Model | Accuracy | Analisis Singkat |
 |------|----------|----------------|
-| CNN Base | Tinggi | Model baseline dengan performa baik namun cenderung overfitting |
-| ResNet50 | Sangat Tinggi | Transfer learning meningkatkan akurasi dan stabilitas model |
-| MobileNetV2 | Sangat Tinggi | Model efisien dengan performa mendekati ResNet50 |
+| CNN Base | 1.0000 | Model baseline dengan performa baik namun cenderung overfitting |
+| ResNet50 | 0.9000 | Transfer learning meningkatkan akurasi dan stabilitas model |
+| MobileNetV2 | 1.0000 | Model efisien dengan performa mendekati ResNet50 |
 
 📌 **Analisis**  
 Hasil evaluasi menunjukkan bahwa model pretrained memberikan performa yang lebih baik dibandingkan CNN yang dilatih dari awal. Transfer learning memungkinkan model memanfaatkan pengetahuan awal dari dataset ImageNet sehingga meningkatkan kemampuan generalisasi model pada data uji.
@@ -114,12 +114,12 @@ Hasil evaluasi menunjukkan bahwa model pretrained memberikan performa yang lebih
 
 ### ResNet50
 <p align="center">
-  <img src="reports/resnet50_acc.png" width="600">
+  <img src="reports/resnet50_cm.png" width="600">
 </p>
 
 ### MobileNetV2
 <p align="center">
-  <img src="reports/mobilenetv2_acc.png" width="600">
+  <img src="reports/mobilenetv2_cm.png" width="600">
 </p>
 
 ---

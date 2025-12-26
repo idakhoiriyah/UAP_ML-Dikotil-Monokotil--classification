@@ -1,0 +1,19 @@
+[project]
+name = "UAP_IdaKhoiriyah-163"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "ida khoiriyah", email = "vvariasi151@gmail.com"},
+]
+dependencies = ["streamlit>=1.12.0", "tensorflow>=2.18.1", "scikit-learn>=1.6.1", "matplotlib>=3.9.4", "pillow>=11.3.0", "numpy>=2.0.2", "altair<5"]
+requires-python = ">=3.9"
+readme = "README.md"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+
+[tool.pdm]
+distribution = true
